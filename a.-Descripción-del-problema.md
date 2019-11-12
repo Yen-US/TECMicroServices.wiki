@@ -1,3 +1,7 @@
+Existen múltiples dispositivos de almacenamiento, los cuales pueden guardas un sin número de archivos con múltiples extensiones, dándoles versatilidad para la aplicación que fuera. Si bien es cierto estos dispositivos mejoraron con el paso de los años y donde antes un disquete solo podía almacenar 512 MB como máximo hoy en día un simple USB puede almacenar 1TB de forma rápido y segura, pero todos estos dispositivos siempre han tenido una limitante, y es su limitada capacidad.
 
+En la actualidad, con la creación de las denominadas "Cloud Platforms" o bien "La Nube", ha permitido que archivos de diferentes tipos puedan ser almacenados en estas plataformas. La ventaja que ofrecen estos servicios, es que soportan cuanta memoria sea necesaria (esto según el servicio, ejemplo algunos son de paga), además de poder compartir solo cierta información, formar un banco de información y demás.
+
+El tercer y último proyecto programado del curso CE Algoritmos y Estructuras de Datos II, de la carrera de Ingeniería en Computadores del Instituto Tecnológico de Costa Rica, tiene como fin hacer un servicio de almacenamiento en la nube. Este será desarrollado en Java y utilizará herramientas como Apache y React para la elaboración tanto del servidor como de la lógica de la data y el front end.
 
 ![microservices](https://user-images.githubusercontent.com/18080793/68717270-f3507f80-056b-11ea-9534-7e8ef92d541f.png)
