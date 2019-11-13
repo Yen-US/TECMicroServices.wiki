@@ -1,7 +1,8 @@
 ## Historias de usuaio
 
+![ms_user](https://user-images.githubusercontent.com/18080793/68725475-30c10700-0584-11ea-9866-da724deb0039.gif)
 
-**Descomposición de user stories en tareas**
+## Descomposición de user stories en tareas
 
 #1. ejecutar una aplicación web escrita en React JS.
 
