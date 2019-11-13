@@ -4,7 +4,7 @@
 
 El algoritmo de Huffman se usa para la compresión o encriptación de datos mediante el estudio de la frecuencia de aparición de caracteres. Fue desarrollado por el norteamericano David Albert Huffman en 1952 mientras hacía el doctorado en el MIT.  El algoritmo funciona a partir de un conjunto dado de símbolos con sus respectivos pesos. Los pesos son la frecuencia de aparición en una cadena. La salida del algoritmo es el mismo conjunto de símbolos de entrada codificado mediante un código binario con un tamaño menor. 
 
-**Implementación: **
+**Implementación**
 
 **Conteo de caracteres:** Para el conteo de caracteres del texto a comprimir se crea un hash donde el key es el carácter y almacena (value) la frecuencia con la que aparece. Si el carácter se repite se le suma 1 a la frecuencia. Luego, se ordenan los caracteres de menor a meyor frecuencia.
 
