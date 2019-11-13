@@ -1,6 +1,6 @@
 ## Historias de usuaio
 
-![ms_user](https://user-images.githubusercontent.com/18080793/68725475-30c10700-0584-11ea-9866-da724deb0039.gif)
+![ms_user](https://user-images.githubusercontent.com/18080793/68726658-c9a55180-0587-11ea-9098-5d46cccd2c2b.gif)
 
 ## Descomposición de user stories en tareas
 
