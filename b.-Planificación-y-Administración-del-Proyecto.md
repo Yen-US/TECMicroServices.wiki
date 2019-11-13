@@ -2,6 +2,13 @@
 
 ![ms_user](https://user-images.githubusercontent.com/18080793/68726658-c9a55180-0587-11ea-9098-5d46cccd2c2b.gif)
 
+## Mapas de Historias de Usuario
+
+
+En este diagrama de historias de usuario se puede observar el plan de iteraciones del proyecto, a su vez se puede ver asignada la distribución de historias de usuario por criticidad , de manera que el proyecto se fuera desarrollando de manera incremental . En este mismo diagrama se aprecia la asignación de tareas las semanas, mediante post-it del color correspondiente, así como un número que indica el peso que tendría dicha iteración.
+![My First Board (2)](https://user-images.githubusercontent.com/18080793/68730738-5a355f00-0593-11ea-8b69-c02d1179818c.jpg)
+
+
 ## Descomposición de user stories en tareas
 
 #1. ejecutar una aplicación web escrita en React JS.
