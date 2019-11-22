@@ -10,4 +10,5 @@
 
 **Implementación:** Para implementar la compresión de la Metadata mediante el algoritmo de huffman, fue necesario implementar un árbol binario con los nodos explicados anteriormente. Este no se comporta como los árboles binarios en los que los hijos izquierdos son menores que los derechos, sino que busca comportarse como un árbol Heap.
 
-FALTA IMAGEN 
+
+![tree](https://user-images.githubusercontent.com/18080793/69392162-b9cdf180-0c9a-11ea-8893-7234e5c90555.jpg)
